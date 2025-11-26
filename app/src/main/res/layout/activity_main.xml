@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity"
-    android:background="#D7CCC8">
+    android:background="@drawable/tic">
 
 
     <TextView
@@ -14,9 +14,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="300dp"
+        android:fontFamily="@font/akaya_telivigala"
         android:text="@string/homeTitle"
-        android:textColor="#575656"
-        android:textSize="34sp"
+        android:textColor="#E70707"
+        android:textSize="40sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.464"

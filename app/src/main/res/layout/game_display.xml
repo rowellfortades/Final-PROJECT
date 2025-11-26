@@ -13,9 +13,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="40dp"
+        android:fontFamily="@font/akaya_kanadaka"
         android:text="Player Turn"
         android:textColor="#3E2723"
-        android:textSize="24sp"
+        android:textSize="30sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -50,15 +51,15 @@
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:backgroundTint="#FFFFFF"
+                    android:backgroundTint="#E20F0F"
                     android:onClick="boardTapped"
-                    android:textColor="#000000"
+                    android:textColor="#F40C0C"
                     android:textSize="40sp" />
 
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#E90C0C" />
 
                 <Button
                     android:id="@+id/b2"
@@ -74,7 +75,7 @@
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#ED0909" />
 
                 <Button
                     android:id="@+id/b3"
@@ -91,7 +92,7 @@
             <View
                 android:layout_width="match_parent"
                 android:layout_height="2dp"
-                android:background="#000000" />
+                android:background="#EF0E0E" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -114,7 +115,7 @@
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#F20A0A" />
 
                 <Button
                     android:id="@+id/b5"
@@ -130,7 +131,7 @@
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#ED0909" />
 
                 <Button
                     android:id="@+id/b6"
@@ -147,7 +148,7 @@
             <View
                 android:layout_width="match_parent"
                 android:layout_height="2dp"
-                android:background="#000000" />
+                android:background="#F80707" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -170,7 +171,7 @@
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#D51717" />
 
                 <Button
                     android:id="@+id/b8"
@@ -180,13 +181,13 @@
                     android:layout_weight="1"
                     android:backgroundTint="#FFFFFF"
                     android:onClick="boardTapped"
-                    android:textColor="#000000"
+                    android:textColor="#F00D0D"
                     android:textSize="40sp" />
 
                 <View
                     android:layout_width="2dp"
                     android:layout_height="match_parent"
-                    android:background="#000000" />
+                    android:background="#DC0C0C" />
 
                 <Button
                     android:id="@+id/b9"
@@ -196,7 +197,7 @@
                     android:layout_weight="1"
                     android:backgroundTint="#FFFFFF"
                     android:onClick="boardTapped"
-                    android:textColor="#000000"
+                    android:textColor="#E70B0B"
                     android:textSize="40sp" />
             </LinearLayout>
         </LinearLayout>
